@@ -1,0 +1,6 @@
+venv/
+pylibs/
+__pycache__/
+*.pyc
+catboost_info/
+.vscode/
